@@ -1,0 +1,20 @@
+# Large model files (download them; see README)
+*.weights
+*.dat
+*.dat.bz2
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv*/
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
